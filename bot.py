@@ -13,7 +13,7 @@ from aiogram.client.default import DefaultBotProperties
 from aiogram.enums import ChatMemberStatus
 from aiogram.exceptions import TelegramRetryAfter, TelegramForbiddenError
 
-BOT_TOKEN = "7790635144:AAHjqweYt3Nuw7M2-J1yR_sFteNNgKq9fz8"
+BOT_TOKEN = ""
 ADMINS = [7528411248, 6204272431, 5723901295]
 CHANNELS = ["@coder_babuin"]
 
@@ -588,4 +588,5 @@ async def main():
     await dp.start_polling(bot)
 
 if __name__ == "__main__":
+
     asyncio.run(main())
